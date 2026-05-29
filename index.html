@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Kamu, Radella ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-heart-container">
+                <div class="loader-heart">💖</div>
+                <div class="loader-ring"></div>
+            </div>
+            <div class="loader-text">Memanggil Radella...</div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+            <div class="loader-dots">
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+            </div>
+            <div class="loader-quote">"Cinta sejati tak pernah lelah meminta maaf"</div>
+        </div>
+        <div class="loader-particles"></div>
+    </div>
+
+    <canvas id="heartsCanvas"></canvas>
+
+    <div class="container" id="mainContainer">
+        <div class="sparkle-overlay"></div>
+
+        <div class="header">
+            <div class="heart-pulse" id="mainHeart">💖</div>
+            <h1 id="mainTitle">Untuk Kamu, Radella</h1>
+            <p class="date" id="dateDisplay"></p>
+        </div>
+
+        <div class="card-carousel">
+            <div class="carousel-track" id="carouselTrack">
+                <div class="carousel-card">
+                    <div class="card-icon">💌</div>
+                    <p class="card-number typewriter" data-text="Hay Dell"></p>
+                    <p class="card-label typewriter" data-text="Aku mau menyampaikan pesan dan kesan terakhir aku dell, Maaf jika kamu tidak suka, aku buat web ini kusus untuk kamu
+                    abis kamu gak mau lagi balas chat WA aku, apakah kita memang udah seasing ini?"></p>
+                    <p class="card-text typewriter" data-text=""></p>
+                </div>
+                <div class="carousel-card">
+                    <div class="card-icon">💔</div>
+                    <p class="card-number typewriter" data-text=""></p>
+                    <p class="card-label typewriter" data-text="sebelum nya aku mita maaf buat kamu gak nyaman dengan membuat kamu menjaga images ketika bersama aku, maaf juga membuat kamu tidak bisa menjadi diri kamu yang biasa saat bersama aku, dan maaaf atas keegoisan aku"></p>
+                    <p class="card-text typewriter" data-text=""></p>
+                </div>
+                <div class="carousel-card">
+                    <div class="card-icon">🥺</div>
+                    <p class="card-number typewriter" data-text=""></p>
+                    <p class="card-label typewriter" data-text="kemarin memang aku yang terlalu berharap sama kamu, aku pikir kamu bisa meluangkan waktu untuk aku dikarena kan kemarin ulang tahun aku maaf yaaa,
+                    padahal kita memang belum ada hubungan resmi dan aku sama sekali belum ada mengungkapkan perasaan aku,
+                    memang hubungan kita masih sejauh HTS san tapi bagi aku hubungan kita udah lebih dari HTS san,
+                    maaf aku memang gak pande mengungkap kan perasaan aku tapi kalok boleh jujur memang aku sama sekali belum pernah nembak seorang gadis,
+                    "></p>
+                    <p class="card-text typewriter" data-text=""></p>
+                </div>
+                <div class="carousel-card">
+                    <div class="card-icon">💕</div>
+                    <p class="card-number typewriter" data-text=""></p>
+                    <p class="card-label typewriter" data-text="Jujur aku kemarin memang cemburu bukan karena baiyon tapi cemburu sama teman teman kamu di karenakan teman teman kamu merebut kamu dari aku di saat hari spesial aku,
+                    ya memang hubungan kita masih sejauh HTS san tapi... tapi di pikir pikir aku yang memang salah paham dengan hubungan kita, aku terlalu bawak perasaan dan terlalu egois padahal kita HTS san maaf yaa...,
+                    aku tau kamu memang udah lama kali gak mabar sama teman teman kamu tapi yang aku sedihkan kita juga udah lama gak main bareng,
+                    aku gak marah kok kalok memang kamu mau main sama teman teman kamu saat main bareng sama aku tapi kembali lagi kamu masih menggangap aku HTS san,
+                    mungkin hubungan ini yang membuat kamu menjaga image sama aku"></p>
+                    <p class="card-text typewriter" data-text=""></p>
+                </div>
+                <div class="carousel-card">
+                    <div class="card-icon">❤️</div>
+                    <p class="card-number typewriter" data-text=""></p>
+                    <p class="card-label typewriter" data-text="Aku harap kamu mengerti sama perasaan aku kemarin,
+                    untuk sekian kali nya aku minta maaf atas semua nya...,
+                    terimakasih untuk perasaan yang nyaman sementara di hari hari yang lalu...,
+                    terimakasih juga untuk kebahagiaan yang pernah kamu berikan ke aku,
+                    terimakasih untuk semua nya...,
+                    aku harap kita gak asing, walau pun hubungan kita gak ada lagi jujur aku masih belum bisa melupakan kebahagiaan hari hari lalu,
+                    dan aku masih belum bisa menerima kalok hubungan kita yang kemarin hanya canda gurau,
+                    namun dari hati kecil aku... aku gak mau kayak gini"></p>
+                    <p class="card-text typewriter" data-text=""></p>
+                </div>
+                <div class="carousel-card">
+                    <div class="card-icon">😊</div>
+                    <p class="card-number typewriter" data-text=""></p>
+                    <p class="card-label typewriter" data-text="adell kalok kamu login dan di asat itu aku juga login maukah kamu mengundang aku dan mengajak main bareng aku, walau pun kita gak on mic tapi mau kamu main bareng sama aku lagi?,
+                    terimakasih yaa Radella... aku bukan mundur aku juga gak mau mundur tapi aku pikir jika kamu masih belum percaya dan nyaman sama aku itu semua pilihan kamu...
+                    dan kamu behak mendapat yang lebih baik, dan seumuran sama kamu...,
+                    aku harap kamu membaca pesan ini...
+                    semangat sekolah nya....."></p>
+                    <p class="card-text typewriter" data-text=""></p>
+                </div>
+            </div>
+            <div class="carousel-nav">
+                <button class="carousel-arrow carousel-prev" id="prevBtn" aria-label="Sebelumnya">‹</button>
+                <div class="carousel-dots" id="carouselDots"></div>
+                <button class="carousel-arrow carousel-next" id="nextBtn" aria-label="Selanjutnya">›</button>
+            </div>
+            <div class="carousel-counter" id="carouselCounter">1 / 6</div>
+        </div>
+
+        <div class="forgive-section fade-slide">
+            <h2>Jika kamu mau merespos bisa kah kamu mengklik tombol di bawah ini?</h2>
+            <div class="forgive-form">
+                <div class="button-group">
+                    <a href="https://wa.me/6285360152981?text=" target="_blank" class="btn btn-yes ripple-btn">
+                        💗 Yaaaa.....
+                    </a>
+                    <a href="https://wa.me/6285360152981?text=Halo%20doni%20%F0%9F%92%94%0A%0AAku%20ngerti%20kok%2C%20aku%20masih%20butuh%20waktu" target="_blank" class="btn btn-no shake-btn">
+                        💔 Beri Aku Waktu
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('dateDisplay').textContent = new Date().toLocaleDateString('id-ID', {
+            day: '2-digit',
+            month: '2-digit',
+            year: 'numeric'
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const loader = document.getElementById('loader');
+            const mainContainer = document.getElementById('mainContainer');
+            mainContainer.style.opacity = '0';
+            const delay = 3500;
+
+            setTimeout(function() {
+                loader.classList.add('loader-fade-out');
+                mainContainer.style.opacity = '1';
+                if (typeof window.startCarouselTypewriter === 'function') {
+                    setTimeout(function() {
+                        window.startCarouselTypewriter();
+                    }, 500);
+                }
+                setTimeout(function() {
+                    loader.style.display = 'none';
+                }, 800);
+            }, delay);
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const track = document.getElementById('carouselTrack');
+            const cards = track.querySelectorAll('.carousel-card');
+            const dots = document.getElementById('carouselDots');
+            const counter = document.getElementById('carouselCounter');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            if (!track) return;
+
+            let currentIndex = 0;
+            const total = cards.length;
+            let isTyping = false;
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            cards.forEach(function(_, i) {
+                const dot = document.createElement('span');
+                dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+                dot.addEventListener('click', function() {
+                    goTo(i);
+                });
+                dots.appendChild(dot);
+            });
+
+            function goTo(index) {
+                if (index < 0) index = 0;
+                if (index >= total) index = total - 1;
+                if (index === currentIndex && isTyping) return;
+                currentIndex = index;
+                track.style.transform = 'translateX(-' + (index * 100) + '%)';
+                counter.textContent = (index + 1) + ' / ' + total;
+                dots.querySelectorAll('.carousel-dot').forEach(function(d, i) {
+                    d.classList.toggle('active', i === index);
+                });
+                startTypewriterForCard(index);
+            }
+
+            function decodeHtml(str) {
+                var txt = document.createElement('textarea');
+                txt.innerHTML = str;
+                return txt.value;
+            }
+
+            function typeText(el, text, callback) {
+                el.textContent = '';
+                let i = 0;
+
+                function type() {
+                    if (i < text.length) {
+                        el.textContent += text.charAt(i);
+                        i++;
+                        setTimeout(type, 30 + Math.random() * 25);
+                    } else {
+                        if (callback) callback();
+                    }
+                }
+                type();
+            }
+
+            function startTypewriterForCard(index) {
+                const card = cards[index];
+                const typeEls = card.querySelectorAll('.typewriter');
+                if (!typeEls.length) return;
+                isTyping = true;
+                let elIndex = 0;
+
+                function typeNext() {
+                    if (elIndex >= typeEls.length) {
+                        isTyping = false;
+                        return;
+                    }
+                    const el = typeEls[elIndex];
+                    const text = decodeHtml(el.getAttribute('data-text') || '');
+                    el.classList.remove('typewriter-done');
+                    el.classList.add('typewriter-active');
+                    if (!text) {
+                        el.classList.remove('typewriter-active');
+                        el.classList.add('typewriter-done');
+                        elIndex++;
+                        setTimeout(typeNext, 200);
+                        return;
+                    }
+                    typeText(el, text, function() {
+                        el.classList.remove('typewriter-active');
+                        el.classList.add('typewriter-done');
+                        elIndex++;
+                        setTimeout(typeNext, 300);
+                    });
+                }
+                typeNext();
+            }
+
+            prevBtn.addEventListener('click', function() {
+                goTo(currentIndex - 1);
+            });
+            nextBtn.addEventListener('click', function() {
+                goTo(currentIndex + 1);
+            });
+
+            track.addEventListener('touchstart', function(e) {
+                touchStartX = e.changedTouches[0].screenX;
+            }, {
+                passive: true
+            });
+
+            track.addEventListener('touchend', function(e) {
+                touchEndX = e.changedTouches[0].screenX;
+                var diff = touchStartX - touchEndX;
+                if (Math.abs(diff) > 50) {
+                    if (diff > 0) goTo(currentIndex + 1);
+                    else goTo(currentIndex - 1);
+                }
+            }, {
+                passive: true
+            });
+
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'ArrowLeft') goTo(currentIndex - 1);
+                if (e.key === 'ArrowRight') goTo(currentIndex + 1);
+            });
+
+            window.startCarouselTypewriter = function() {
+                startTypewriterForCard(0);
+            };
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const els = document.querySelectorAll('.fade-slide');
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.3
+            });
+            els.forEach(function(el) {
+                observer.observe(el);
+            });
+        });
+
+        const canvas = document.getElementById('heartsCanvas');
+        const ctx = canvas.getContext('2d');
+        let hearts = [];
+        let animId;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        class Heart {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * canvas.width;
+                this.y = -20;
+                this.size = 10 + Math.random() * 20;
+                this.speedY = 0.8 + Math.random() * 1.5;
+                this.speedX = (Math.random() - 0.5) * 0.5;
+                this.opacity = 0.3 + Math.random() * 0.4;
+                this.swing = Math.random() * 2;
+                this.swingSpeed = 0.01 + Math.random() * 0.02;
+                this.angle = 0;
+                this.hue = Math.random() * 30 + 340;
+            }
+            update() {
+                this.y += this.speedY;
+                this.angle += this.swingSpeed;
+                this.x += Math.sin(this.angle) * this.swing;
+                if (this.y > canvas.height + 30) this.reset();
+            }
+            draw() {
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                ctx.globalAlpha = this.opacity;
+                ctx.font = this.size + 'px serif';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                const emojis = ['❤️', '💖', '💗', '💕', '💘'];
+                ctx.fillText(emojis[Math.floor(Math.random() * emojis.length)], 0, 0);
+                ctx.restore();
+            }
+        }
+
+        for (let i = 0; i < 25; i++) {
+            const h = new Heart();
+            h.y = Math.random() * canvas.height;
+            hearts.push(h);
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            hearts.forEach(function(h) {
+                h.update();
+                h.draw();
+            });
+            animId = requestAnimationFrame(animate);
+        }
+        animate();
+
+        document.querySelectorAll('.ripple-btn, .shake-btn').forEach(function(btn) {
+            btn.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                ripple.className = 'ripple-span';
+                const rect = btn.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
+                ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
+                btn.appendChild(ripple);
+                setTimeout(function() {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+
+        document.getElementById('mainContainer').addEventListener('mousemove', function(e) {
+            const heart = document.getElementById('mainHeart');
+            const rect = heart.getBoundingClientRect();
+            const cx = rect.left + rect.width / 2;
+            const cy = rect.top + rect.height / 2;
+            const dx = (e.clientX - cx) / 20;
+            const dy = (e.clientY - cy) / 20;
+            heart.style.transform = 'translate(' + dx + 'px, ' + dy + 'px) scale(1.2)';
+        });
+        document.getElementById('mainContainer').addEventListener('mouseleave', function() {
+            document.getElementById('mainHeart').style.transform = '';
+        });
+
+        let bgHue = 0;
+        setInterval(function() {
+            bgHue = (bgHue + 0.2) % 360;
+            document.body.style.background = 'linear-gradient(135deg, hsl(' + bgHue + ', 100%, 95%), hsl(' + (bgHue + 20) + ', 90%, 85%), hsl(' + (bgHue + 40) + ', 80%, 75%))';
+        }, 100);
+    </script>
+</body>
+
+</html>
